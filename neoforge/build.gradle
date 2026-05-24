@@ -3,6 +3,24 @@ plugins {
     id 'net.neoforged.moddev'
 }
 
+repositories {
+    maven {
+        name = "Modrinth"
+        url = "https://api.modrinth.com/maven"
+        content {
+            includeGroup "maven.modrinth"
+        }
+    }
+}
+
+dependencies {
+    implementation 'org.xerial:sqlite-jdbc:3.45.1.0'
+    runtimeOnly 'org.xerial:sqlite-jdbc:3.45.1.0'
+    additionalRuntimeClasspath "org.xerial:sqlite-jdbc:3.45.1.0"
+
+    implementation "maven.modrinth:cc-tweaked:${cc_version_neoforge}"
+}
+
 neoForge {
     version = neoforge_version
     // Automatically enable neoforge AccessTransformers if the file exists
