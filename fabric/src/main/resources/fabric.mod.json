@@ -16,7 +16,7 @@
     "environment": "*",
     "entrypoints": {
         "main": [
-            "ru.robo.cccode.CCCode"
+          "org.novelocity.ccextra.CCExtra"
         ]
     },
     "mixins": [

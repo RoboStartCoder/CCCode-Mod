@@ -10,7 +10,7 @@ pluginManagement {
                 }
             }
             filter {
-                includeGroup('net.fabricmc')
+                includeGroupAndSubgroups('net.fabricmc')
                 includeGroup('fabric-loom')
             }
         }
@@ -18,13 +18,12 @@ pluginManagement {
             forRepository {
                 maven {
                     name = 'Sponge'
-                    url = uri('https://repo.spongepowered.org/repository/maven-public')
+                    url = uri('https://spongepowered.org')
                 }
             }
             filter {
                 includeGroupAndSubgroups("org.spongepowered")
             }
-
         }
     }
 }
@@ -34,9 +33,7 @@ plugins {
 }
 
 
-
-
-rootProject.name = 'CCCode-Mod'
+rootProject.name = 'CCExtra-Mod'
 include('common')
 include('fabric')
 include('neoforge')
