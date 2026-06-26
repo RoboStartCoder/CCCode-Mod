@@ -23,11 +23,11 @@ public class DatabaseManager {
         instance = this;
         try {
             Class.forName("org.sqlite.JDBC");
-            String url = "jdbc:sqlite:" + dbPath.toAbsolutePath().toString();
+            String url = "jdbc:sqlite:" + dbPath.toAbsolutePath();
             Constants.LOG.debug("Database: {}", url);
             connection = DriverManager.getConnection(url);
         } catch (SQLException | ClassNotFoundException e) {
-            e.printStackTrace();
+            Constants.LOG.error(e.toString());
         }
     }
 

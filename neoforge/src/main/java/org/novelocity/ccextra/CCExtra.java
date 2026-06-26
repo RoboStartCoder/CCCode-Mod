@@ -14,7 +14,6 @@ import org.novelocity.ccextra.utils.DatabaseManager;
 public class CCExtra {
 
     public CCExtra(IEventBus eventBus) {
-        Constants.LOG.info("Hello NeoForge world!");
         CommonClass.init();
 
         NeoForge.EVENT_BUS.register(this);
